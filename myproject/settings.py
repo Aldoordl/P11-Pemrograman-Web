@@ -72,3 +72,4 @@ DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 # [LANGKAH 1] ARAHKAN @login_required KE HALAMAN LOGIN KITA
 # Aksi : Tempel 1 baris LOGIN_URL tepat di bawah garis ini
 # ---------------------------------------------------------------------
+LOGIN_URL = 'login'
